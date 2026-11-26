@@ -131,6 +131,108 @@ main{max-width:860px;margin:auto;padding:10px 16px 72px}
 .rad.dim .r-ctr{fill:var(--muted)}.rad.dim .r-node circle{fill:var(--bg);stroke:var(--muted)}.rad.dim .r-nt{fill:var(--muted)}
 .cap{text-align:center;color:var(--muted);font-size:15px;margin-top:4px}
 .note{margin-top:12px;font-size:14px;color:var(--muted)}
+.tabs{display:flex!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:1 0 auto;padding:6px 12px!important;white-space:nowrap}
+.pet-home{display:grid;gap:14px}
+.pet-top{display:flex;flex-wrap:wrap;gap:6px}
+.pill{padding:2px 12px;border-radius:99px;background:var(--accent);color:var(--on);font-size:14px}
+.pill.soft{background:var(--soft);color:var(--accent)}
+.pet-stage{display:grid;justify-items:center;gap:4px;padding:8px 0 4px;border-radius:22px;background:radial-gradient(circle at 50% 75%,var(--soft),transparent 70%)}
+.pet-svg{width:120px;height:auto;display:block}
+.pet-svg.big{width:min(220px,62vw)}
+.p-shadow{fill:var(--line)}
+.p-z{fill:var(--muted);font:700 17px var(--round)}
+.pet-name{font-size:18px;color:var(--accent)}
+.bubble{position:relative;max-width:min(330px,100%);padding:10px 16px;border-radius:18px;background:var(--surface);border:1.5px solid var(--line);font-size:15.5px;line-height:1.6;text-align:center}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-8px;width:14px;height:14px;background:var(--surface);border-right:1.5px solid var(--line);border-bottom:1.5px solid var(--line);transform:translateX(-50%) rotate(45deg)}
+.xp{display:grid;gap:4px;font-size:14px;color:var(--muted)}
+.xp-bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden}
+.xp-bar i{display:block;height:100%;border-radius:9px;background:var(--accent)}
+.basket{display:grid;gap:6px}
+.foods{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.food{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:var(--soft);font-size:27px;line-height:1;position:relative}
+.food small{position:absolute;right:4px;bottom:2px;font-size:12px;color:var(--accent)}
+.food:hover{outline:2px solid var(--accent)}
+.muted{color:var(--muted)}.small{font-size:13.5px}
+.btn.big{padding:10px 26px;font-size:17px}
+.draw-wait{display:grid;justify-items:center;gap:16px;padding:28px}
+.deck{position:relative;width:110px;height:140px}
+.deck i{position:absolute;inset:0;border-radius:16px;background:linear-gradient(140deg,#9A6B76,#8E6F5E);border:3px solid var(--surface);box-shadow:var(--shadow)}
+.deck i:nth-child(1){transform:rotate(-9deg) translateX(-10px)}.deck i:nth-child(2){transform:rotate(5deg) translateX(8px)}
+.deck i:nth-child(3)::after{content:"✦";position:absolute;inset:0;display:grid;place-items:center;color:#F8F1F0;font-size:30px}
+.dcard{display:grid;gap:8px;align-content:start;min-height:150px;padding:20px;border-radius:22px;background:var(--surface);box-shadow:var(--shadow);border-top:6px solid var(--accent)}
+.dcard p{font-size:18.5px;line-height:1.7}
+.dcard.task{border-top-color:var(--good)}
+.dcard.gold{border-top-color:#C9A55E;background:linear-gradient(160deg,var(--surface),rgba(224,190,118,.18))}
+.dcard.gold .label{color:#9A7A3A}
+.check{display:grid;gap:14px}
+.check fieldset{border:0;margin:0;padding:0;display:grid;gap:6px}
+.check legend{padding:0;margin-bottom:6px;font-weight:700}
+.check legend small,.chk small{font-weight:400;color:var(--muted);font-size:13.5px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{flex:1;min-width:56px}
+.seg input,.pick input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;text-align:center;padding:7px 0;border-radius:14px;background:var(--soft);color:var(--accent);cursor:pointer}
+.seg.mood span{font-size:24px;padding:4px 0}
+.seg input:checked+span{background:var(--accent);color:var(--on)}
+.seg input:focus-visible+span,.pick input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:10px 14px;border-radius:16px;background:var(--soft);cursor:pointer}
+.chk input{width:20px;height:20px;margin-top:4px;accent-color:var(--accent);flex:none}
+.chk em{font-style:normal}
+.note-in{font-weight:700;margin-top:2px}
+.check input[type=text],.check input:not([type]),.setup input:not([type]),.card input:not([type]){font:inherit;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.done{display:grid;gap:6px}.done-h{font-size:19px;font-weight:700;color:var(--accent)}
+.miles{display:grid;gap:10px}
+.mile{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-radius:20px;background:var(--surface);box-shadow:var(--shadow);opacity:.75}
+.mile.on{opacity:1;outline:2px solid var(--accent)}
+.mile b{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--soft);color:var(--accent);font-size:20px;line-height:1}
+.mile b small{font-size:11px}
+.mile.on b{background:var(--accent);color:var(--on)}
+.mile p{font-size:14.5px;color:var(--muted)}
+.sub-h{font-size:19px;margin:26px 0 10px;color:var(--accent)}
+.dex{display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:6px}
+.dex span,.dex button{display:grid;place-items:center;height:34px;border-radius:10px;font-size:12.5px;font-variant-numeric:tabular-nums}
+.dex span{background:var(--line);color:var(--muted);opacity:.6}
+.dex .got{background:var(--accent);color:var(--on)}
+.dex-text{margin-top:12px;min-height:1.8em;font-size:16px;display:grid;gap:8px}
+.dex-text .art{max-width:320px}
+.art{display:block;width:100%;height:auto;border-radius:16px;filter:saturate(1.45) brightness(1.04) contrast(1.03)}
+.dcard.energy{background:linear-gradient(170deg,var(--surface) 55%,rgba(255,214,140,.22));border-top-color:#D9A15F;box-shadow:0 10px 28px rgba(217,161,95,.25)}
+@media (prefers-reduced-motion:no-preference){.art .tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}.art .rays{transform-origin:150px 72px;animation:spin 40s linear infinite}}
+@keyframes tw{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.6)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dcard .art{margin-bottom:4px}
+.cert{display:grid;justify-items:center;gap:6px;text-align:center;padding:26px 20px;border-radius:26px;background:var(--surface);border:3px double #C9A55E;box-shadow:var(--shadow)}
+.cert h3{font-size:24px;line-height:1.4;color:var(--accent)}
+.setup{display:grid;gap:10px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pick span{display:grid;justify-items:center;gap:2px;padding:10px 4px;border-radius:20px;background:var(--soft);cursor:pointer;border:2.5px solid transparent}
+.pick .pet-svg{width:100%;max-width:110px}
+.pick input:checked+span{border-color:var(--accent);background:var(--surface)}
+#mileDlg{text-align:center}
+#mileBody{display:grid;justify-items:center;gap:6px;margin-bottom:16px}
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stat3 div{display:grid;gap:2px;padding:12px 4px;border-radius:18px;background:var(--soft)}
+.stat3 b{font-size:30px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat3 span{font-size:13.5px;color:var(--muted)}
+.hello{text-align:center;font-size:16px}
+.medal{font-size:56px;line-height:1.2}
+.mile-big{font-size:26px;font-weight:700;color:var(--accent)}
+@media (prefers-reduced-motion:no-preference){
+ .pet-stage.happy .pet-svg{animation:hop .5s ease 2}
+ .pet-stage.pop .pet-svg{animation:hop .45s ease 1}
+ .pet-stage .wave{transform-box:fill-box;transform-origin:50% 90%;animation:wave 1s ease-in-out 2}
+ .pet-stage .heart{animation:float 1.4s ease-out 1}
+ .draw-cards.flip .dcard{animation:flip .6s ease both}.draw-cards.flip .dcard.task{animation-delay:.15s}
+ .deck i:nth-child(3){animation:bob 2.4s ease-in-out infinite}
+}
+@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-14px)}}
+@keyframes wave{0%,100%{rotate:0deg}50%{rotate:-18deg}}
+@keyframes float{from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(-18px)}}
+@keyframes flip{from{opacity:0;transform:perspective(600px) rotateY(80deg)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
 .tip{display:grid;gap:4px;margin-top:12px;padding:14px 17px;border:2px dashed var(--accent);border-radius:20px}
 .new{flex:none;align-self:center;margin-left:auto;padding:0 10px;border-radius:99px;font-size:12.5px;font-weight:400;background:var(--soft);color:var(--accent);white-space:nowrap}
 .ex{margin-top:14px;padding:14px 17px;background:var(--soft);border-radius:20px 20px 20px 6px}
@@ -164,6 +266,7 @@ dialog::backdrop{background:rgba(50,44,44,.62)}
 <header class="top"><div class="top-in">
   <a class="brand" href="#home" data-go="home">ADS銷售攻略大補帖</a>
   <nav class="tabs" aria-label="主題">
+    <a href="#pet" data-go="pet">每日打卡</a>
     <a href="#knowledge" data-go="knowledge">知識文案</a>
     <a href="#daily" data-go="daily">一般文案</a>
     <a href="#sales" data-go="sales">銷售秘訣</a>
@@ -173,6 +276,7 @@ dialog::backdrop{background:rgba(50,44,44,.62)}
 </div></header>
 <main id="app"></main>
 
+<dialog id="mileDlg" aria-label="連續打卡獎勵"><div id="mileBody"></div><button class="btn main big" type="button" onclick="this.closest('dialog').close()">收下獎勵</button></dialog>
 <dialog id="practice" aria-label="練口說">
   <div class="bar" id="pBar"></div>
   <div class="d-top"><span id="pCount"></span><button class="btn" id="pClose" type="button">關閉</button></div>
@@ -501,6 +605,7 @@ function home(){return `
 <section class="hero"><h1>ADS銷售攻略大補帖</h1><p>限動文案、銷售觀念和常見迷思都在這裡。今天想練哪一個？</p>
 <div class="stats"><span>${K.length} 類產品</span><span>${total} 則知識文案</span><span>可複製・可練口說</span></div></section>
 ${rings(false,"home-rings")}
+<a class="topic c-rose" href="#pet" data-go="pet" style="margin:0 0 14px"><i>每天</i><b>每日打卡</b><span>早上抽能量小卡和任務小卡，晚上自評打卡，連續打卡有驚喜</span></a>
 <div class="topics">
 <a class="topic c-rose" href="#knowledge" data-go="knowledge"><i>${total} 則</i><b>知識類型限動文案</b><span>照著唸就能練口說</span></a>
 <a class="topic c-amber" href="#daily" data-go="daily"><i>${D.length} 類</i><b>一般類型限動文案</b><span>日常、價值觀、故事、互動、事業、情緒共鳴</span></a>
@@ -693,12 +798,464 @@ function people(){
 ${g.note?`<p class="note">⚠️ ${esc(g.note)}</p>`:""}</article>`).join("")}</div>`;
 }
 
-const views={home,knowledge,daily,sales,myths,people};
+const EC=`去發光，不是等著被照亮
+好運眷顧勇者
+放下對完美的執著，接納當下的真實
+我存在的價值，與生俱來無需證明
+不是沒有路，是還沒走出來
+允許自己堅強同時也可以脆弱
+每一次呼吸，都在重新開始
+允許生活有起有落，也是一種規律
+見世面、經風雨就是別在溫室裡 溫室裡長大的花是不堅韌的
+沒有什麼正確選擇，但我們要讓自己選擇變更正確
+別讓別人的眼光，決定你的高度
+生活是你寫出的劇本，不喜歡就動筆改寫他
+凡事發生皆有利於你
+把抱怨的時間，拿去行動
+世界上沒有真正的絕望，只有被思想困住的囚徒
+你不想做的是一定不要做，但想做不敢做的事，就一定要做
+我能給世界的貢獻就是成為一個幸福的人
+願我們都有，發現微小幸福的能力
+跌倒了，就順便看看風景
+真正的勇士不是手持利劍的人，而是拿著生鏽的劍，心懷忐忑卻還是慢慢往前走的人
+無需依靠任何人期待，來證明自己價值
+如果生活有點悶的話，跑起來就有風了
+每個寒冬的句點，都是春暖花開
+不是在等機會，是在創造機會
+用行動，回答所有懷疑
+焦慮迷茫的反義詞，是具體 去做去體的事吧
+星星永遠不會懼怕黑暗，越黑暗星星越閃耀
+把荊棘當花路才能在尖刺上開出花
+目標是穿過沼澤，不是對抗每一隻鱷魚
+世界不會為了膽怯者讓路，但會為勇者重新洗牌
+心之所想，心之所向
+只有兩個人你需要在意，8歲的你跟80歲的你 一個希望你勇敢開始，一個希望你不留遺憾
+萬物皆有裂痕，那是光照進來的地方
+如果已在谷底，怎樣都是往上
+你會救自己於水火，千千萬萬次
+活著的花，有一萬種開法
+好好睡一覺，就是人生最美好的重啟方式
+回頭看，輕舟已過萬重山
+只要你足夠努力，生命必有餘地
+生活比你想的遼闊，不要只活在愛恨裡
+這世界沒什麼好畏懼，反正只來這一次
+往前走，總有人跟你同路
+不是非得沿著已經開拓的路走，就算前方雜草叢生，你所到之處將皆成路
+因為你有能力跨越，考驗才會降臨
+這世界多溫柔，來自你內心多強韌
+主角不是被選的，是自己站上台的
+人生不是為了失敗而生
+每天都離喜歡的自己再靠近一點點
+你永遠配得上一切，勇敢讓世界看見你
+生活再糟糕，都不妨礙你越來越好
+要知道，只有你認為自己受傷，這些傷害才真的發生
+改變感受就能改變命運
+有時候迷路是好的，才能去到一個沒人知道的地方
+先愛自己，才有力量愛別人
+要相信夢想能到的地方，有一天腳步也會跟上
+你不是未來的預言師，是更有力量的創造者
+豐富自己比取悅他人更有力量
+堅持做對的事，時間會給答案
+當你夠努力，幸運就會來找你
+別讓昨天的失敗，偷走今天的勇氣
+你比你想的，更有能力
+行動，是焦慮最好的解藥
+別只盯著結果，享受變強的過程
+發自己的光，不必吹熄別人的火焰
+今天的不舒服，是成長的聲音
+親愛的，接受未知給你的挑戰 因為不確定才是成長的快速通道
+有一天當你磁場變得更強大，生命中不匹配的人事物自然會離開
+成長很大一部分是接受，接受突如其來、接受孤獨、接受不被理解、也包含接受自己的不完美
+承認自己做錯，不代表否定整個人
+所有美好事物，都會在適當時候來到你身邊
+你的節奏，不跟別人比，只超越昨天的自己
+你走過的一切都不白費，這些經歷都在更完整你的世界
+美好需要一點點時間
+雖然你很不看好自己，但我想告訴你我知道你有多好
+好好愛自己，這個獨一無二的你
+你以為的黑夜籠罩，抬頭才能看到星光閃耀
+你的真誠，是你最好的必殺技
+不是做給別人看，是活給自己看
+不要提前焦慮，生活是見招拆招
+不要活在過去或者未來，才是快樂的絕招
+願你成為溫暖有力量的人
+別等心情好才行動，行動了心情就會好
+成功是每天無數小小習慣堆疊的
+世界破破爛爛，總有人會縫縫補補
+一切都是最好的安排，凡事發生皆有利於我
+允許自己是自己，允許別人是別人
+夢想從不逃跑，逃跑的只會是自己
+做自己的治癒者
+不必借光而行，你就是那道光
+努力不是為誰，是不願錯過最好的自己
+成為自己想成為的那種人
+別讓猶豫，耽誤了你的行動
+你能做到的，比你認為的還多
+對的那條路，往往不是舒服的
+堅持別人不堅持的，擁有別人沒擁有的
+今天你很棒，明天也會是
+低谷，是為了讓你跳得更高
+主角不用向NPC自證
+每一個「我做到了」，都從「我試試看」開始
+心態好了，人生就順了
+不是你變好了生活才快樂，而是你快樂了生活才會變好
+做了才有答案，想太多只有煩惱
+別小看每天一點點的力量
+心很小，裝喜歡的東西就好
+好起來的從不是生活，是你自己
+你選擇的心境，正在塑造你的磁場
+你不用試圖摘月，月亮會為你而來
+努力的意義是，以後的每一天身邊都是自己喜歡的人和事
+最痛苦的不是失敗，是我本來可以
+你會熬過這一段沒有人知道的低潮
+不拿自己的第一天，去比較別人的1000天
+別人爬到山頂很厲害，而你從谷底爬出來也很強
+別拿現在才知道的答案，責怪當時自己怎麼沒這樣
+現在的辛苦，正是你的上坡路
+花不會因為沒人看就不盛開`.split("\n");
+const GOLD=`你正在把習慣變成改變的力量。
+堅持本身，就是一種光芒。
+守住對自己的承諾，才是真正的強大。
+每天都出現的人，最後都會被看見。
+你不是三分鐘熱度，你是持續發光。
+習慣是複利，你已經開始累積。
+能堅持的人，運氣都不會太差。
+你已經證明了：你做得到。`.split("\n");
+const TC=`發一則「分享日常」限動，要有一個具體的事件。
+發一則價值觀限動：寫一段自己的感想。
+從知識文案挑一則，練口說唸三遍。
+運用一段客人的對話分享。
+從族群痛點地圖挑一個人，發一段限動。
+發一則互動限動：投票或問答。
+分享一組自己的 BA，不限定產品。
+寫下一個你自己的「相同的舉例」故事。
+發一則情緒共鳴限動，分享今天看到的一件事。
+找一個成分，講觀眾要的好處。
+把一則產品文案，改成「使用產品後的自己」。
+今天的限動認真介紹一個產品。
+發一段飲食觀念。
+發收單故事。
+分享一次菜單。
+練習一次口說。
+發一則個人故事限動。
+讀完一則知識文案，用自己的話重講一次。
+寫下三個最常被問的問題，準備好你的回答。
+跟跳出來的陌生人互動（脆、IG 都可以）
+發文前用「發文前自查」檢查一次。
+幫一位客人做 14 天關心表的下一步。
+練習用一句話說出產品適合誰。
+發一則事業工作類限動：收單、出貨或培訓。
+找一則脆文，寫下你的感受。
+今天的限動加上一個問題，邀請大家回覆。
+把一個太專業的說法，改成聽得懂的比喻。
+錄一段 15 秒的口說限動。
+挑一個族群，分享他的生活型態和痛點。
+分享一次自己的改變。
+發一個引導觀眾回覆的限動（比方：想知道哪裡買得到，回覆什麼我傳給你）
+整理限動精選。
+寫下這週最開心的一次成交或對話。
+發一則「我陪你14天」的服務說明。
+分享纖體班概念。
+發一段自己以前沒有的飲食觀念。
+發一段幫客人搭配的限動。
+早上發一則限動，晚上再發一則。
+用拆解每天金額的方式，練習說一次價錢。
+把今天的一個小突破記下來。
+寫一則從「人」出發的文案。
+發一則有生活感的限動：吃的、穿的、去的地方。
+回頭看一週前的限動，想想哪則反應最好、為什麼。
+挑一個產品，說出它最適合的三種人。
+主動關心一位很久沒聯絡的客人。`.split("\n");
+const TEMPLATE=`（他會說的話：痛點）
+我以前（我朋友）也是這樣……（相同的舉例）
+後來我只先做了一件事：（一個很小的動作）
+現在（想成為的樣子／改變後的情境）
+你是不是也有一樣的困擾？想聊聊可以私訊我～`;
+
+/* ===== 每日打卡＋小動物 ===== */
+const SK="ads-pet-v1";
+const FOOD=[
+ {k:"straw",e:"🍓",n:"草莓",xp:6},{k:"cookie",e:"🍪",n:"餅乾",xp:3},{k:"carrot",e:"🥕",n:"紅蘿蔔",xp:4},
+ {k:"milk",e:"🥛",n:"牛奶",xp:4},{k:"apple",e:"🍎",n:"蘋果",xp:3},{k:"honey",e:"🍯",n:"蜂蜜",xp:4}];
+const STAGE=[{n:"神秘的蛋",x:0},{n:"寶寶",x:5},{n:"小朋友",x:60},{n:"少年",x:180},{n:"長大了",x:360}];
+const SPECIES={cat:{n:"小貓",fur:"#D8C3B3",dark:"#A88B78",inner:"#E7C3BE",belly:"#F4ECE5"},
+ rabbit:{n:"小兔",fur:"#EEE6E1",dark:"#B9ABA3",inner:"#E6BDC2",belly:"#FBF8F5"},
+ shiba:{n:"小柴",fur:"#D7A27C",dark:"#A9764F",inner:"#F1E3D6",belly:"#F7EEE5"}};
+const MILE=[
+ {d:3,n:"起步徽章",t:"踏出第一步！連續三天，習慣正在發芽"},
+ {d:7,n:"金色能量卡",t:"抽到一張金色稀有卡，之後每滿 7 天再送一張"},
+ {d:14,n:"陪伴徽章",t:"呼應「我陪你14天」：你也陪自己走過了兩週"},
+ {d:21,n:"進階文案範本",t:"習慣養成！解鎖隱藏的「人放射」文案範本"},
+ {d:30,n:"畢業證書",t:"連續 30 天畢業！解鎖印有你名字的畢業證書"}];
+const pad=n=>String(n).padStart(2,"0");
+const dkey=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const addDays=(k,n)=>{const [y,m,d]=k.split("-").map(Number);return dkey(new Date(y,m-1,d+n))};
+let TODAY=dkey(new Date());
+const weekKey=k=>{const [y,m,d]=k.split("-").map(Number);const t=new Date(y,m-1,d);t.setDate(t.getDate()-((t.getDay()+6)%7));return dkey(t)};
+const shuffle=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let ST=null, petMsg="", petAnim="", mileShow=null;
+function load(){TODAY=dkey(new Date());try{ST=JSON.parse(localStorage.getItem(SK))}catch(_){ST=null}
+ if(ST&&ST.v===1&&ST.tdeck.length!==TC.length){ST.tdeck=shuffle(TC.length);ST.tp=0;if(ST.draw&&ST.draw.t>=TC.length)ST.draw.t=ST.tdeck[ST.tp++]}
+ if(ST&&ST.v===1&&ST.deck.length!==EC.length){ST.deck=shuffle(EC.length);ST.dp=0;ST.got=[];if(ST.draw)ST.draw=null}
+ if(!ST||ST.v!==1)ST={v:1,me:"",pet:null,xp:0,deck:shuffle(EC.length),dp:0,tdeck:shuffle(TC.length),tp:0,draw:null,got:[],days:{},basket:{},best:0,gold:[],ticketWeek:"",mileSeen:[],lastTask:""};}
+function save(){try{localStorage.setItem(SK,JSON.stringify(ST))}catch(_){}}
+function streakFrom(k){let n=0;while(ST.days[k]){n++;k=addDays(k,-1)}return n}
+function streak(){return ST.days[TODAY]?streakFrom(TODAY):streakFrom(addDays(TODAY,-1))}
+function stageOf(x){let s=0;STAGE.forEach((t,i)=>{if(x>=t.x)s=i});return s}
+function acc(){const b=ST.best;return {blush:b>=3,wave:b>=3,bow:b>=7,scarf:b>=14,star:b>=21,cap:b>=30}}
+function petSVG(type,stage,mood,a,big){
+ const c=SPECIES[type]||SPECIES.cat;
+ if(stage===0){const crack=ST.xp>=2;return `<svg class="pet-svg${big?" big":""}" viewBox="0 -20 200 220" aria-hidden="true">
+<ellipse cx="100" cy="188" rx="46" ry="7" class="p-shadow"/>
+<ellipse cx="100" cy="118" rx="54" ry="66" fill="#F4ECE3" stroke="#CDB8A6" stroke-width="3"/>
+<ellipse cx="78" cy="96" rx="11" ry="8" fill="${c.inner}"/><ellipse cx="124" cy="132" rx="14" ry="10" fill="${c.fur}"/><ellipse cx="90" cy="152" rx="8" ry="6" fill="${c.fur}"/>
+${crack?`<polyline points="70,84 84,96 94,84 106,98 118,86 130,98" fill="none" stroke="#A88B78" stroke-width="3" stroke-linejoin="round"/>`:""}</svg>`}
+ const s=[0,.7,.82,.92,1][stage],sw=2.6,eyeY=90;
+ let g="";
+ // tail
+ if(type==="cat")g+=`<path d="M140 162 C178 156 178 116 158 106" fill="none" stroke="${c.dark}" stroke-width="13" stroke-linecap="round"/><path d="M140 162 C178 156 178 116 158 106" fill="none" stroke="${c.fur}" stroke-width="8" stroke-linecap="round"/>`;
+ if(type==="shiba")g+=`<path d="M138 146 c26 -4 32 -32 12 -38 c-16 -4 -22 12 -8 18" fill="none" stroke="${c.fur}" stroke-width="12" stroke-linecap="round"/>`;
+ if(type==="rabbit")g+=`<circle cx="146" cy="164" r="13" fill="${c.belly}" stroke="${c.dark}" stroke-width="${sw}"/>`;
+ // body
+ g+=`<ellipse cx="100" cy="155" rx="40" ry="31" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/><ellipse cx="100" cy="161" rx="24" ry="18" fill="${c.belly}"/>`;
+ g+=`<ellipse cx="80" cy="182" rx="15" ry="8" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/><ellipse cx="120" cy="182" rx="15" ry="8" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/>`;
+ g+=`<ellipse cx="62" cy="146" rx="10" ry="14" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/>`;
+ g+=(a.wave&&mood==="happy")?`<ellipse class="wave" cx="144" cy="118" rx="10" ry="15" transform="rotate(-35 144 118)" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/>`:`<ellipse cx="138" cy="146" rx="10" ry="14" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/>`;
+ // ears
+ if(type==="rabbit")g+=`<g><ellipse cx="80" cy="34" rx="14" ry="38" transform="rotate(-12 80 70)" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/><ellipse cx="80" cy="38" rx="6" ry="26" transform="rotate(-12 80 70)" fill="${c.inner}"/><ellipse cx="120" cy="34" rx="14" ry="38" transform="rotate(12 120 70)" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/><ellipse cx="120" cy="38" rx="6" ry="26" transform="rotate(12 120 70)" fill="${c.inner}"/></g>`;
+ else{const lo=type==="shiba"?"60,74 64,32 98,54":"62,70 64,26 96,52",ro=type==="shiba"?"140,74 136,32 102,54":"138,70 136,26 104,52",li=type==="shiba"?"68,64 70,42 88,56":"68,62 69,38 86,54",ri=type==="shiba"?"132,64 130,42 112,56":"132,62 131,38 114,54";
+  g+=`<polygon points="${lo}" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}" stroke-linejoin="round"/><polygon points="${ro}" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}" stroke-linejoin="round"/><polygon points="${li}" fill="${c.inner}"/><polygon points="${ri}" fill="${c.inner}"/>`}
+ // head
+ g+=`<circle cx="100" cy="92" r="52" fill="${c.fur}" stroke="${c.dark}" stroke-width="${sw}"/>`;
+ if(type==="shiba")g+=`<ellipse cx="100" cy="119" rx="27" ry="16" fill="${c.belly}"/><ellipse cx="80" cy="74" rx="5" ry="3" fill="${c.belly}"/><ellipse cx="120" cy="74" rx="5" ry="3" fill="${c.belly}"/>`;
+ if(type==="cat")g+=`<path d="M92 46 v8 M100 43 v10 M108 46 v8" stroke="${c.dark}" stroke-width="3" stroke-linecap="round"/>`;
+ // face
+ const ink="#3E3433";
+ if(mood==="sleep")g+=`<path d="M69 95 Q80 104 91 95 M109 95 Q120 104 131 95" fill="none" stroke="${ink}" stroke-width="4" stroke-linecap="round"/>`;
+ else if(mood==="happy")g+=`<path d="M69 99 Q80 84 91 99 M109 99 Q120 84 131 99" fill="none" stroke="${ink}" stroke-width="4.2" stroke-linecap="round"/>`;
+ else g+=[78,122].map(x=>`<ellipse cx="${x}" cy="94" rx="12.5" ry="14.5" fill="${ink}"/><circle cx="${x+4.5}" cy="88" r="5.2" fill="#fff"/><circle cx="${x-4.5}" cy="100.5" r="2.4" fill="#fff"/>`).join("");
+ g+=`<ellipse cx="100" cy="109" rx="4.2" ry="3" fill="${type==="rabbit"?"#D99AA2":"#7E5753"}"/>`;
+ g+=mood==="sleep"?`<ellipse cx="100" cy="117" rx="3" ry="2.6" fill="none" stroke="${ink}" stroke-width="2.2"/>`:`<path d="M93 114 Q96.5 119 100 114 Q103.5 119 107 114" fill="none" stroke="${ink}" stroke-width="2.4" stroke-linecap="round"/>`;
+ {const o=(a.blush||mood==="happy")?.7:.45;g+=`<ellipse cx="64" cy="112" rx="10" ry="6" fill="#E3A2A4" opacity="${o}"/><ellipse cx="136" cy="112" rx="10" ry="6" fill="#E3A2A4" opacity="${o}"/>`;}
+ // accessories
+ if(a.scarf)g+=`<path d="M58 128 Q100 148 142 128 L142 139 Q100 159 58 139Z" fill="#8FA89C" stroke="#6E8679" stroke-width="2"/><path d="M118 142 l8 24 l12 -4 l-6 -22Z" fill="#8FA89C" stroke="#6E8679" stroke-width="2"/>`;
+ if(a.bow)g+=`<g transform="translate(66 60)"><path d="M0 0 L-15 -9 L-15 9Z M0 0 L15 -9 L15 9Z" fill="#C4909B" stroke="#A3707C" stroke-width="2" stroke-linejoin="round"/><circle r="4.5" fill="#A3707C"/></g>`;
+ if(a.star)g+=`<polygon transform="translate(132 60) scale(.9)" points="0,-12 3.5,-4 12,-4 5,2 8,11 0,6 -8,11 -5,2 -12,-4 -3.5,-4" fill="#E0BE76" stroke="#B9964F" stroke-width="1.6" stroke-linejoin="round"/>`;
+ if(a.cap)g+=`<g><rect x="80" y="40" width="40" height="12" rx="3" fill="#4A4445"/><polygon points="56,38 100,22 144,38 100,54" fill="#5A5354" stroke="#3E393A" stroke-width="2" stroke-linejoin="round"/><path d="M134 41 v18" stroke="#E0BE76" stroke-width="3"/><circle cx="134" cy="61" r="4" fill="#E0BE76"/></g>`;
+ if(mood==="sleep")g+=`<text x="150" y="40" class="p-z">z</text><text x="164" y="24" class="p-z" style="font-size:22px">Z</text>`;
+ if(mood==="happy")g+=`<path class="heart" d="M160 46 c-4 -8 -14 -4 -10 4 l10 10 l10 -10 c4 -8 -6 -12 -10 -4z" fill="#D58A98"/>`;
+ return `<svg class="pet-svg${big?" big":""}" viewBox="0 -20 200 220" aria-hidden="true"><ellipse cx="100" cy="190" rx="${48*s}" ry="7" class="p-shadow"/><g transform="translate(100 190) scale(${s}) translate(-100 -190)">${g}</g></svg>`;
+}
+function petMood(){
+ if(petAnim==="happy")return "happy";
+ const last=Object.keys(ST.days).sort().pop();
+ if(!ST.days[TODAY]&&!(ST.draw&&ST.draw.d===TODAY)&&last&&last<addDays(TODAY,-1))return "sleep";
+ if(ST.days[TODAY])return "happy";
+ return "normal";
+}
+function petSay(){
+ if(petMsg)return petMsg;
+ const nm=ST.pet.name, st=stageOf(ST.xp);
+ if(petMood()==="sleep")return `zZ…你回來了！${nm}好想你～先抽今天的卡吧！`;
+ if(!(ST.draw&&ST.draw.d===TODAY))return st===0?"蛋裡好像有東西在動…先抽今天的能量小卡吧！":`早安！${nm}陪你抽今天的能量小卡～`;
+ if(!ST.days[TODAY])return `今天的任務記得做喔！晚上回來打卡，${nm}等你帶食物回來～`;
+ if(Object.values(ST.basket).some(n=>n>0))return st===0?"把食物給蛋吃，牠就會孵出來喔！":"肚子好餓～快把籃子裡的食物餵給我！";
+ return "今天吃好飽！明天見～";
+}
+function petView(){
+ load();
+ const sk=streak(),drawn=ST.draw&&ST.draw.d===TODAY,done=!!ST.days[TODAY];
+ const y1=addDays(TODAY,-1),y2=addDays(TODAY,-2),wk=weekKey(TODAY);
+ const canTicket=!ST.days[y1]&&ST.days[y2]&&ST.ticketWeek!==wk;
+ const total=Object.values(ST.days).filter(d=>!d.ticket).length;
+ const next=MILE.find(m=>ST.best<m.d);
+ return `<div class="head"><h2>每日打卡</h2><p>早上抽能量小卡和任務小卡，晚上回來自評打卡。紀錄只存在這支手機的瀏覽器。</p></div>
+<section class="card pet-home">
+ <div class="stat3"><div><b>${sk}</b><span>連續天數 🔥</span></div><div><b>${total}</b><span>累積打卡</span></div><div><b>${ST.got.length}</b><span>收集小卡</span></div></div>
+ <p class="hello">${done?"今天已經打卡了，明天見！":drawn?"今天的任務記得做喔，晚上回來打卡～":"早安！先來抽今天的能量小卡吧～"}</p>
+ ${ST.ticketWeek!==wk?`<div class="pet-top"><span class="pill soft">🎟️ 本週補打卡券 1 張</span></div>`:""}
+ ${canTicket?`<div class="tip"><span class="label">🎟️ 昨天忘了打卡？</span><p>用本週的補打卡券補昨天，連續天數不會中斷。</p><div class="actions" style="margin-top:6px"><button class="btn main" type="button" data-ticket="1">使用補打卡券</button></div></div>`:""}
+</section>
+<h2 class="sec">☀️ 早上：抽今日小卡</h2><p class="sub">每天一次，能量小卡共 ${EC.length} 張，全部抽完之前不會重複</p>
+${drawn?`<div class="two draw-cards">
+ <div class="dcard energy">${art(artKey(ST.draw.e))}<span class="label">能量小卡 No.${ST.draw.e+1}</span><p>${esc(EC[ST.draw.e])}</p></div>
+ <div class="dcard task"><span class="label good">今日任務小卡</span><p>${esc(TC[ST.draw.t])}</p></div>
+</div>`:`<div class="card draw-wait"><div class="deck" aria-hidden="true"><i></i><i></i><i></i></div><button class="btn main big" type="button" data-draw="1">抽今天的卡</button></div>`}
+<h2 class="sec">🌙 晚上：今日自評打卡</h2><p class="sub">誠實面對自己就好，沒做到也沒關係</p>
+${done?doneView():checkForm(drawn)}
+<h2 class="sec">🎁 連續打卡獎勵</h2><p class="sub">${next?`再連續 ${Math.max(next.d-sk,0)} 天解鎖「${next.n}」`:"所有獎勵都解鎖了！"}（最高紀錄 ${ST.best} 天）</p>
+<div class="miles">${MILE.map(m=>`<div class="mile${ST.best>=m.d?" on":""}"><b>${m.d}<small>天</small></b><div><strong>${m.n}</strong><p>${m.t}</p></div><span>${ST.best>=m.d?"✅":"🔒"}</span></div>`).join("")}</div>
+${ST.gold.length?`<h3 class="sub-h">✨ 金色能量卡</h3><div class="list">${ST.gold.map(i=>`<div class="dcard gold">${art("star")}<span class="label">金色稀有卡</span><p>${esc(GOLD[i])}</p></div>`).join("")}</div>`:""}
+${ST.best>=21?`<h3 class="sub-h">📝 進階文案範本</h3><div class="card"><div class="lines">${paras(TEMPLATE)}</div><div class="actions">${copyBtn(TEMPLATE)}</div></div>`:""}
+${ST.best>=30?cert():""}
+<h2 class="sec">📖 能量卡圖鑑</h2><p class="sub">已收集 ${ST.got.length}／${EC.length} 張，點數字看卡片內容</p>
+<div class="dex">${EC.map((_,i)=>ST.got.includes(i)?`<button type="button" class="got" data-dex="${i}">${i+1}</button>`:`<span>${i+1}</span>`).join("")}</div>
+<p class="dex-text" id="dexText" aria-live="polite"></p>
+<div class="actions" style="margin-top:24px"><button class="btn" type="button" data-rename="1">${ST.me?`名字：${esc(ST.me)}・修改`:"設定名字（會印在畢業證書上）"}</button></div>`;
+}
+function checkForm(drawn){return `<form class="card check" id="checkForm">
+<fieldset><legend>今天發了幾則限動？</legend><div class="seg">${["0","1","2","3+"].map((v,i)=>`<label><input type="radio" name="posts" value="${i}" ${i===0?"checked":""}><span>${v}</span></label>`).join("")}</div></fieldset>
+<label class="chk"><input type="checkbox" name="task" ${drawn?"":"disabled"}><span>完成今日任務小卡${drawn?"":"<small>（先抽卡才有任務）</small>"}</span></label>
+<label class="chk"><input type="checkbox" name="care"><span>回覆或關心了客人</span></label>
+<label class="chk"><input type="checkbox" name="study"><span>練口說或讀了大補帖</span></label>
+<label class="chk"><input type="checkbox" name="self"><span>照顧自己：喝水、運動或早睡</span></label>
+<fieldset><legend>今天的狀態</legend><div class="seg mood">${["😫","🙂","😄"].map((v,i)=>`<label><input type="radio" name="mood" value="${i}" ${i===1?"checked":""}><span>${v}</span></label>`).join("")}</div></fieldset>
+<label class="note-in" for="noteIn">今天一句收穫（可以不填）</label>
+<input id="noteIn" name="note" maxlength="60" placeholder="例如：今天第一次錄口說限動！">
+<button class="btn main big" type="submit">完成今天的打卡</button>
+</form>`}
+function doneView(){const d=ST.days[TODAY];const mood=["😫","🙂","😄"][d.mood??1];
+ const enc=d.mood===0?"今天辛苦了，能回來打卡就很棒，明天再一起加油！":d.mood===2?"今天狀態超好！把這份能量帶到明天～":"穩穩地完成了一天，給自己拍拍手！";
+ return `<div class="card done"><p class="done-h">✅ 今天已經打卡 ${mood}</p><p>${enc}</p>${d.note?`<div class="ex" style="margin-top:10px"><span class="label">今天的收穫</span><p>${esc(d.note)}</p></div>`:""}</div>`}
+function cert(){const c=ST.cert||TODAY;return `<h3 class="sub-h">🎓 畢業證書</h3><div class="cert"><span class="label">ADS銷售攻略大補帖</span><h3>連續打卡 30 天<br>畢業證書</h3><p class="medal">🏅</p><p><b>${esc(ST.me||"夥伴")}</b></p><p>完成連續 30 天打卡挑戰</p><p class="muted">${c.replace(/-/g,"．")}</p></div>`}
+function setupView(){const t=ST.pet0||"cat";return `<div class="head"><h2>每日打卡</h2><p>先領養一隻小動物！每天早上抽卡、晚上打卡，就能餵牠長大。</p></div>
+<form class="card setup" id="setupForm">
+<p class="label">選一隻小動物</p>
+<div class="pick">${Object.keys(SPECIES).map(k=>`<label><input type="radio" name="type" value="${k}" ${k===t?"checked":""}><span>${petSVG(k,2,"normal",{},false)}<b>${SPECIES[k].n}</b></span></label>`).join("")}</div>
+<label class="note-in" for="petName">幫牠取名字</label><input id="petName" name="pname" maxlength="8" required placeholder="例如：可可">
+<label class="note-in" for="meName">你的名字（會出現在畢業證書上）</label><input id="meName" name="me" maxlength="10" placeholder="例如：小美">
+<button class="btn main big" type="submit">領養，開始打卡</button>
+<p class="muted small">紀錄只存在這支手機的瀏覽器，換手機或清除瀏覽器資料會重新開始。</p>
+</form>`}
+function doDraw(){
+ if(ST.draw&&ST.draw.d===TODAY)return;
+ if(ST.dp>=ST.deck.length){ST.deck=shuffle(EC.length);ST.dp=0}
+ if(ST.tp>=ST.tdeck.length){ST.tdeck=shuffle(TC.length);ST.tp=0}
+ const e=ST.deck[ST.dp++],t=ST.tdeck[ST.tp++];
+ ST.draw={d:TODAY,e,t}; if(!ST.got.includes(e))ST.got.push(e);
+ petMsg=""; save();
+}
+function doCheck(f){
+ if(ST.days[TODAY])return;
+ const fd=new FormData(f),posts=+fd.get("posts"),d={posts,task:!!fd.get("task"),care:!!fd.get("care"),study:!!fd.get("study"),self:!!fd.get("self"),mood:+fd.get("mood"),note:(fd.get("note")||"").trim()};
+ ST.days[TODAY]=d;
+
+ afterStreak(); save();
+ const got=FOOD.filter(x=>ST.basket[x.k]>0).map(x=>x.e+"×"+ST.basket[x.k]).join(" ");
+ petMsg=got?`打卡完成！拿到 ${got}，快餵我～`:"打卡完成！今天休息也沒關係，明天見～";
+}
+function afterStreak(){
+ const s=streak(),prev=ST.best; if(s>ST.best)ST.best=s;
+ while(ST.gold.length<Math.min(GOLD.length,Math.floor(ST.best/7))){const left=[...GOLD.keys()].filter(i=>!ST.gold.includes(i));ST.gold.push(left[Math.floor(Math.random()*left.length)])}
+ const hit=MILE.filter(m=>m.d>prev&&m.d<=ST.best&&!ST.mileSeen.includes(m.d));
+ hit.forEach(m=>{ST.mileSeen.push(m.d);if(m.d===14)ST.xp+=30;if(m.d===30)ST.cert=TODAY});
+ if(hit.length)mileShow=hit[hit.length-1];
+}
+function feed(k){if(!(ST.basket[k]>0))return 0;const f=FOOD.find(x=>x.k===k);ST.basket[k]--;ST.xp+=f.xp;return f.xp}
+function rerenderPet(anim){petAnim=anim||"";show("pet",true);if(mileShow){showMile(mileShow);mileShow=null}if(anim){clearTimeout(rerenderPet.t);rerenderPet.t=setTimeout(()=>{petAnim="";if(document.body.dataset.view==="pet")show("pet",true)},1400)}}
+function showMile(m){const dl=document.getElementById("mileDlg");document.getElementById("mileBody").innerHTML=`<p class="mile-big">🎉 連續 ${m.d} 天！</p><p class="medal">🏅</p><h3>解鎖「${m.n}」</h3><p>${m.t}</p>`;try{dl.showModal()}catch(_){}}
+document.addEventListener("submit",e=>{
+ if(e.target.id==="setupForm"){e.preventDefault();const fd=new FormData(e.target),n=(fd.get("pname")||"").trim();if(!n)return;ST.pet={type:fd.get("type"),name:n};ST.me=(fd.get("me")||"").trim();petMsg=`你好！我是${n}，請多多指教～`;save();show("pet");}
+ if(e.target.id==="checkForm"){e.preventDefault();doCheck(e.target);rerenderPet("happy");}
+});
+document.addEventListener("click",e=>{
+ if(document.body.dataset.view!=="pet")return;
+ const t=e.target.closest("[data-draw],[data-feed],[data-feedall],[data-ticket],[data-dex],[data-rename]");if(!t)return;
+ if(t.dataset.draw){doDraw();rerenderPet("pop");document.querySelector(".draw-cards")?.classList.add("flip");}
+ else if(t.dataset.feed){const before=stageOf(ST.xp),x=feed(t.dataset.feed);const after=stageOf(ST.xp);petMsg=after>before?(before===0?`破殼而出！我是${ST.pet.name}～`:`我長大了！現在是「${STAGE[after].n}」`):`好好吃！成長值 +${x}`;save();rerenderPet("happy");}
+ else if(t.dataset.feedall){const before=stageOf(ST.xp);let x=0;FOOD.forEach(f=>{while(ST.basket[f.k]>0)x+=feed(f.k)});const after=stageOf(ST.xp);petMsg=after>before?(before===0?`破殼而出！我是${ST.pet.name}～`:`我長大了！現在是「${STAGE[after].n}」`):`吃得好飽！成長值 +${x}`;save();rerenderPet("happy");}
+ else if(t.dataset.ticket){const y1=addDays(TODAY,-1);ST.days[y1]={ticket:true};ST.ticketWeek=weekKey(TODAY);afterStreak();petMsg="補打卡成功！連續紀錄保住了～";save();rerenderPet("happy");}
+ else if(t.dataset.dex){const el=document.getElementById("dexText");el.innerHTML=`${art(artKey(+t.dataset.dex))}<span>No.${+t.dataset.dex+1}　${esc(EC[+t.dataset.dex])}</span>`;}
+ else if(t.dataset.rename){renameUI();}
+});
+function renameUI(){const box=document.createElement("div");box.className="card";box.innerHTML=`<label class="note-in" for="rn2">你的名字</label><input id="rn2" maxlength="10" value="${esc(ST.me||"")}"><div class="actions"><button class="btn main" type="button" id="rnOk">儲存</button></div>`;
+ const a=document.querySelector("[data-rename]").parentElement;a.replaceWith(box);document.getElementById("rn2").focus();
+ document.getElementById("rnOk").onclick=()=>{ST.me=document.getElementById("rn2").value.trim();save();show("pet",true)};}
+
+/* 能量小卡插圖 */
+const ARTS={
+sun:`<defs><linearGradient id="gSun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7E9DF"/><stop offset="1" stop-color="#EED3C9"/></linearGradient></defs><rect width="300" height="150" fill="url(#gSun)"/>
+<g stroke="#E3B48E" stroke-width="5" stroke-linecap="round" opacity=".8"><path d="M150 38v-18M112 52l-12-12M188 52l12-12M95 86H77M205 86h18"/></g>
+<circle cx="150" cy="96" r="38" fill="#E8B48C"/><circle cx="150" cy="96" r="26" fill="#EFC6A2"/>
+<path d="M0 118 Q70 92 140 116 T300 108 V150 H0Z" fill="#C7A398"/><path d="M0 132 Q90 112 170 132 T300 126 V150 H0Z" fill="#AE8A82"/>`,
+star:`<defs><linearGradient id="gStar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2DCEA"/><stop offset="1" stop-color="#D3CBE0"/></linearGradient></defs><rect width="300" height="150" fill="url(#gStar)"/>
+<polygon points="150,30 160,60 192,60 166,79 176,110 150,91 124,110 134,79 108,60 140,60" fill="#E2C07C" stroke="#C9A55E" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#F7F1EA"><path d="M62 42l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M238 34l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M246 98l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><circle cx="92" cy="104" r="3"/><circle cx="214" cy="70" r="2.5"/><circle cx="40" cy="96" r="2.5"/></g>
+<path d="M0 136 Q40 118 80 132 Q120 116 160 134 Q210 118 250 132 Q280 122 300 130 V150 H0Z" fill="#F4EFF5"/>`,
+moon:`<defs><linearGradient id="gMoon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6F5F6E"/><stop offset="1" stop-color="#8A7484"/></linearGradient></defs><rect width="300" height="150" fill="url(#gMoon)"/>
+<mask id="gMk"><rect width="300" height="150" fill="#fff"/><circle cx="178" cy="60" r="32" fill="#000"/></mask><circle cx="160" cy="70" r="36" fill="#F2E4C6" mask="url(#gMk)"/>
+<g fill="#F2E4C6"><path d="M70 40l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M236 92l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><circle cx="110" cy="100" r="2.6"/><circle cx="230" cy="40" r="2.2"/><circle cx="50" cy="110" r="2"/><circle cx="268" cy="64" r="2.4"/></g>
+<path d="M0 130 Q60 116 120 128 T240 124 T300 126 V150 H0Z" fill="#5C4E5B"/>`,
+flower:`<rect width="300" height="150" fill="#F1E5E4"/>
+<path d="M150 150 C148 120 152 100 150 82" stroke="#8FA89C" stroke-width="6" fill="none" stroke-linecap="round"/>
+<ellipse cx="132" cy="118" rx="16" ry="7" transform="rotate(-30 132 118)" fill="#9DB3A7"/><ellipse cx="168" cy="112" rx="16" ry="7" transform="rotate(30 168 112)" fill="#9DB3A7"/>
+<g transform="translate(150 66)" fill="#D6A0AA">${[0,60,120,180,240,300].map(a=>`<ellipse rx="13" ry="22" transform="rotate(${a}) translate(0 -18)"/>`).join("")}</g><circle cx="150" cy="66" r="12" fill="#E7C489"/>
+<g transform="translate(70 104)" fill="#E2BDC3">${[0,72,144,216,288].map(a=>`<ellipse rx="7" ry="11" transform="rotate(${a}) translate(0 -9)"/>`).join("")}<circle r="6" fill="#E7C489"/></g>
+<g transform="translate(234 96)" fill="#C9B1CC">${[0,72,144,216,288].map(a=>`<ellipse rx="7" ry="11" transform="rotate(${a}) translate(0 -9)"/>`).join("")}<circle r="6" fill="#E7C489"/></g>
+<path d="M70 150 V118 M234 150 V110" stroke="#8FA89C" stroke-width="4"/>`,
+sprout:`<rect width="300" height="150" fill="#E5ECE5"/><circle cx="242" cy="38" r="16" fill="#EDD3AE"/>
+<ellipse cx="150" cy="136" rx="80" ry="18" fill="#B99D89"/>
+<path d="M150 128 C150 112 150 98 152 84" stroke="#7F9A8D" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M151 92 C126 92 112 76 114 60 C134 60 150 72 151 92Z" fill="#94B0A2"/><path d="M152 86 C172 84 190 68 186 50 C166 52 152 66 152 86Z" fill="#A9C2B4"/>
+<g fill="#C9D8CE"><circle cx="72" cy="56" r="4"/><circle cx="96" cy="34" r="3"/><circle cx="210" cy="84" r="3"/></g>`,
+mountain:`<defs><linearGradient id="gMt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6EBEF"/><stop offset="1" stop-color="#D7DFE5"/></linearGradient></defs><rect width="300" height="150" fill="url(#gMt)"/>
+<polygon points="0,150 80,70 150,150" fill="#A9B6C0"/><polygon points="90,150 180,38 280,150" fill="#7F909D"/><polygon points="180,38 160,64 172,60 182,70 194,58 204,62" fill="#F7F4F1"/>
+<path d="M180 38 V12" stroke="#5E6B75" stroke-width="3"/><path d="M180 12 L204 19 L180 26Z" fill="#C4909B"/>
+<polygon points="200,150 260,96 300,130 300,150" fill="#93A3AE"/>`,
+path:`<rect width="300" height="150" fill="#EEE6DC"/><circle cx="222" cy="40" r="14" fill="#EAC59E"/>
+<path d="M0 84 Q150 70 300 86 V150 H0Z" fill="#CBD5C4"/>
+<path d="M142 84 Q160 98 140 110 Q112 128 132 150 H196 Q168 130 182 112 Q196 98 156 84Z" fill="#F6EFE6"/>
+<g fill="#9EB49F"><circle cx="54" cy="84" r="16"/><circle cx="78" cy="90" r="11"/><circle cx="252" cy="88" r="15"/><circle cx="230" cy="94" r="9"/></g>
+<path d="M54 100v12M252 103v12" stroke="#8A7468" stroke-width="4"/>`,
+heart:`<rect width="300" height="150" fill="#F3E5E7"/>
+<path d="M150 124 C102 92 92 70 104 54 C116 38 140 42 150 60 C160 42 184 38 196 54 C208 70 198 92 150 124Z" fill="#CC8F9C"/>
+<path d="M118 60 C124 52 132 52 136 56" stroke="#F3D7DC" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g fill="#E2C07C"><path d="M70 50l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path d="M232 88l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g><g fill="#DDB3BB"><circle cx="232" cy="44" r="5"/><circle cx="76" cy="112" r="4"/></g>`,
+kite:`<rect width="300" height="150" fill="#E2EAEF"/>
+<g stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".9" fill="none"><path d="M30 60 Q60 50 90 60"/><path d="M40 96 Q80 86 120 96"/><path d="M220 120 Q250 112 280 120"/></g>
+<polygon points="196,22 226,58 196,96 166,58" fill="#D6A0AA"/><polygon points="196,22 226,58 196,58" fill="#E7C489"/><polygon points="166,58 196,96 196,58" fill="#E7C489"/>
+<path d="M196 96 C180 118 160 104 140 124 C124 140 100 130 84 146" stroke="#8D7A7F" stroke-width="2.5" fill="none"/>
+<g fill="#9DB3A7"><path d="M170 108l-8-6v12z"/><path d="M136 128l-8-6v12z"/></g>`,
+boat:`<rect width="300" height="150" fill="#E2E9EC"/>
+<polygon points="0,96 50,60 96,96" fill="#C8D3DA"/><polygon points="60,96 120,50 180,96" fill="#B6C4CD"/><polygon points="200,96 250,66 300,96" fill="#C8D3DA"/>
+<path d="M0 98 Q30 90 60 98 T120 98 T180 98 T240 98 T300 98 V150 H0Z" fill="#9FB6C0"/>
+<path d="M0 118 Q30 110 60 118 T120 118 T180 118 T240 118 T300 118 V150 H0Z" fill="#88A2AE"/>
+<path d="M150 50 V100" stroke="#7E6A62" stroke-width="3"/><polygon points="152,52 186,96 152,96" fill="#F7F1EA"/><polygon points="148,62 126,96 148,96" fill="#E9DCCD"/>
+<path d="M118 100 H190 L178 114 H130Z" fill="#B48F86"/>`,
+butterfly:`<rect width="300" height="150" fill="#ECE6EF"/>
+<path d="M40 120 C80 100 90 130 120 110 C140 96 136 90 146 84" stroke="#C6B6CC" stroke-width="3" stroke-dasharray="3 7" fill="none" stroke-linecap="round"/>
+<g transform="translate(170 70) rotate(-12)"><ellipse cx="-20" cy="-14" rx="22" ry="17" fill="#C9AACD"/><ellipse cx="20" cy="-14" rx="22" ry="17" fill="#D6A0AA"/><ellipse cx="-15" cy="14" rx="14" ry="12" fill="#D6A0AA"/><ellipse cx="15" cy="14" rx="14" ry="12" fill="#C9AACD"/>
+<rect x="-3.5" y="-24" width="7" height="46" rx="3.5" fill="#6E5E6A"/><path d="M-2 -24 Q-10 -40 -16 -42 M2 -24 Q10 -40 16 -42" stroke="#6E5E6A" stroke-width="2.2" fill="none"/></g>
+<g fill="#E2C07C"><circle cx="240" cy="36" r="3"/><circle cx="96" cy="40" r="2.5"/><circle cx="252" cy="112" r="2.5"/></g>`,
+cloud:`<defs><linearGradient id="gCl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5E8EF"/><stop offset="1" stop-color="#EEE6EA"/></linearGradient></defs><rect width="300" height="150" fill="url(#gCl)"/>
+<circle cx="228" cy="42" r="16" fill="#F0D9B8"/>
+<g fill="#FFFFFF"><circle cx="110" cy="86" r="26"/><circle cx="140" cy="74" r="32"/><circle cx="174" cy="88" r="24"/><rect x="86" y="88" width="112" height="24" rx="12"/></g>
+<g fill="#FAF7F8" opacity=".9"><circle cx="46" cy="118" r="14"/><circle cx="66" cy="112" r="18"/><rect x="34" y="116" width="54" height="14" rx="7"/><circle cx="246" cy="116" r="12"/><circle cx="264" cy="110" r="15"/><rect x="236" y="114" width="44" height="12" rx="6"/></g>`
+};
+const ART_RULES=[
+ [/舟|船|水火|沼澤|鱷魚|洗牌/,"boat"],
+ [/山|谷底|谷|上坡|爬/,"mountain"],
+ [/月|黑夜|黑暗|低潮/,"moon"],
+ [/星|閃耀|發光|發自己的光|那道光/,"star"],
+ [/光|照亮|火焰|太陽/,"sun"],
+ [/花|盛開|開法|春暖|溫室|荊棘/,"flower"],
+ [/風|跑起來/,"kite"],
+ [/路|往前|腳步|走/,"path"],
+ [/愛|溫柔|溫暖|治癒|幸福|喜歡|真誠/,"heart"],
+ [/呼吸|睡|重啟|允許|接受|放下|脆弱|焦慮/,"cloud"],
+ [/成長|習慣|一點點|每天|時間|堆疊|美好|開始/,"sprout"],
+ [/勇|劍|挑戰|考驗|改變|自由|選擇/,"butterfly"]
+];
+const ART_KEYS=Object.keys(ARTS);
+function artKey(i){const t=EC[i]||"";for(const [re,k] of ART_RULES)if(re.test(t))return k;return ART_KEYS[i%ART_KEYS.length]}
+let artN=0;
+const SPK=(x,y,r,c,d)=>`<path class="tw" style="animation-delay:${d}s" d="M${x} ${y-r}Q${x} ${y} ${x+r} ${y}Q${x} ${y} ${x} ${y+r}Q${x} ${y} ${x-r} ${y}Q${x} ${y} ${x} ${y-r}Z" fill="${c}"/>`;
+function art(k){const id="a"+(artN++);
+ let sc=ARTS[k].replace(/id="(g\w+)"/g,`id="$1${id}"`).replace(/url\(#(g\w+)\)/g,`url(#$1${id})`);
+ const rays=[...Array(16)].map((_,i)=>{const a1=(i*22.5-4)*Math.PI/180,a2=(i*22.5+4)*Math.PI/180;return `${150+260*Math.cos(a1)},${72+260*Math.sin(a1)} ${150+260*Math.cos(a2)},${72+260*Math.sin(a2)}`}).map(p=>`<polygon points="150,72 ${p}"/>`).join("");
+ const over=`<radialGradient id="glow${id}" cx="50%" cy="48%" r="55%"><stop offset="0" stop-color="#FFF3D6" stop-opacity=".6"/><stop offset=".45" stop-color="#FFE2A8" stop-opacity=".28"/><stop offset="1" stop-color="#FFE7B8" stop-opacity="0"/></radialGradient><g class="rays" fill="#FFFFFF" opacity=".2">${rays}</g><rect width="300" height="150" fill="url(#glow${id})"/>`;
+ sc=sc.replace(/(<rect width="300" height="150" fill="[^"]+"\/>)/,"$1"+over);
+ const sp=SPK(34,30,9,"#FFD87A",0)+SPK(270,28,7,"#FFFFFF",.6)+SPK(262,112,8,"#FFD87A",1.1)+SPK(48,104,6,"#FFFFFF",.3)+SPK(214,58,5,"#FFE9A8",.9)+SPK(92,58,5,"#FFFFFF",1.4);
+ return `<svg class="art" viewBox="0 0 300 150" aria-hidden="true">${sc}${sp}</svg>`}
+
+const pet=()=>petView();
+const views={home,knowledge,daily,sales,myths,people,pet};
 function show(v,keep){
   if(!views[v]) v="home";
   clips=[]; cur=v; document.body.dataset.view=v; app.innerHTML=views[v]();
   document.querySelectorAll(".tabs a").forEach(a=>a.dataset.go===v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   if(!keep) scrollTo(0,0);
+  const at=document.querySelector(".tabs a[aria-current]");if(at&&at.scrollIntoView&&!keep)try{at.scrollIntoView({block:"nearest",inline:"center"})}catch(_){}
 }
 function route(){const h=location.hash.slice(1);const k=K.find(x=>"knowledge-"+x.id===h);const q=K.find(x=>"people-"+x.id===h);if(q){pp=q.id;gsel=-1;show("people")}else if(k){product=k.id;show("knowledge")}else show(h||"home")}
 
